@@ -4,6 +4,8 @@ Welcome to the qpython3-core wiki!
 
 ## How to start
 
+Please follow [the *Initial QPython3 Core Toolchain* issue](https://github.com/qpython-android/qpython3-core/issues/9) to get it's progress.
+
 ## How to contribute
 
 
