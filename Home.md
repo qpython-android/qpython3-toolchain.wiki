@@ -13,6 +13,11 @@ Please follow [the *Initial QPython3 Core Toolchain* issue](https://github.com/q
 - QPython3-toolchain : https://github.com/qpython-android/qpython3-toolchain
 - Pyenv + Python3.6.4 : https://github.com/pyenv/pyenv
 
+## Available packages
+
+- [OpenBLAS](https://github.com/AIPYX/OpenBLAS)
+- [Numpy](https://github.com/AIPYX/numpy)
+
 ## How to contribute
 
 
