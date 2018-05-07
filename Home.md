@@ -6,6 +6,13 @@ Welcome to the qpython3-core wiki!
 
 Please follow [the *Initial QPython3 Core Toolchain* issue](https://github.com/qpython-android/qpython3-core/issues/9) to get it's progress.
 
+### Required
+
+- Macosx 10.12.x
+- Crystax NDK : https://www.crystax.net/android/ndk
+- QPython3-toolchain : https://github.com/qpython-android/qpython3-toolchain
+- Pyenv + Python3.6.4 : https://github.com/pyenv/pyenv
+
 ## How to contribute
 
 
