@@ -17,6 +17,6 @@ Please follow [the *Initial QPython3 Core Toolchain* issue](https://github.com/q
 
 
 ## Forum && Maillist
-- [Visit QPython3-core group](https://groups.google.com/forum/#!categories/qpython/qpython3-core)
+- [Visit QPython3-toolchain group](https://groups.google.com/forum/#!categories/qpython/qpython3-toolchain)
 
 ## History 
