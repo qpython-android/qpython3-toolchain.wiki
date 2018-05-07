@@ -1,4 +1,4 @@
-Welcome to the qpython3-core wiki!
+Welcome to the qpython3-toolchain wiki! It's a toolchain for teaching you to custom your QPython3's core by your self.
 
 ## About
 
